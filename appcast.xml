@@ -4,11 +4,11 @@
         <title>KeyMic</title>
         <item>
             <title>1.0.5</title>
-            <pubDate>Tue, 15 Dec 2026 18:22:05 +1100</pubDate>
+            <pubDate>Tue, 15 Dec 2026 21:53:21 +1100</pubDate>
             <sparkle:version>1.0.5</sparkle:version>
             <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/lorne-luo/keymic-updates/releases/download/v1.0.5/KeyMic-1.0.5-universal.zip" length="8303097" type="application/octet-stream" sparkle:edSignature="6E1NBZwKzYMY092wesmbP92FM0yoba8e0fzuMxfvtnSyt4aN3fOYtopsZuAUc35aokuXGlRLBbMzcUAed7QcDg=="/>
+            <enclosure url="https://github.com/lorne-luo/keymic-updates/releases/download/v1.0.5/KeyMic-1.0.5-universal.zip" length="8390364" type="application/octet-stream" sparkle:edSignature="utvHCR06y0TKp2puPHHwHfbYWqmTtG6pIwVYNWBf0EtBxWXGl0c3S/fkPGJmySOKLGJSjZRziekkTkHpnpN/Aw=="/>
         </item>
     </channel>
 </rss>
